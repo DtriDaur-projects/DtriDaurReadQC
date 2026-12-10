@@ -1,0 +1,9 @@
+species:
+  daur:
+    hifi_raw: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/resources/T4_m64165_220812_090332.hifi_reads.fastq.gz
+    hifi_junk: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurPBAsm/results/reads/pacbio_male/daur.junk.fastq.gz
+    hifi_clean: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurPBAsm/results/reads/pacbio_male/daur.keepers.filt.fastq.gz
+  dtri:
+    hifi_raw: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/resources/T8_m64269e_220814_162735.hifi_reads.fastq.gz
+    hifi_junk: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurPBAsm/results/reads/pacbio_male/dtri.junk.fastq.gz
+    hifi_clean: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurPBAsm/results/reads/pacbio_male/dtri.keepers.filt.fastq.gz

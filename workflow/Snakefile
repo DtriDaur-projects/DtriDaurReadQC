@@ -1,0 +1,18 @@
+from snakemake.utils import min_version
+import pandas as pd
+import os
+import gzip
+
+min_version("9.4.0")
+
+configfile: "config/config.yaml"
+
+SP = ["daur","dtri"]
+
+include: "rules/longreadsum.smk"
+include: "rules/seqkit.smk"
+
+rule all:
+    input:
+        collect(rules.longreadsum.output,species=SP,readset=["hifi_raw","hifi_clean"]),
+        collect(rules.seqkit.output,species=SP,readset=["hifi_raw","hifi_clean"])
